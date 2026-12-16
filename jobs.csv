@@ -16,3 +16,110 @@ Our market specialisms include:
 - Commodities
 - Financial Technology
 - Governance, Risk, & Compliance",https://hk.linkedin.com/jobs/view/portfolio-manager-at-venture-search-4501175007,2027-03-16,"$250,000.00/yr - $5,000,000.00/yr"
+Java Software Developer,Full-time,,6 - 10 Years,"Hong Kong, Hong Kong SAR",IT Services and IT Consulting,2026-12-04,2027-03-16,"Project Description: We are looking for a Core Java developer to join the Structured Products Pricing team and help develop and transform our Structured Products Pricing and execution platform. You will work close to the business, solve demanding production problems and contribute throughout the software delivery lifecycle. Your Team:
+
+• The role is within the Structured Products Pricing engineering team.
+
+• The wider team has members in Hong Kong, Poland, United States.
+
+• You will work closely with the trading desk, product owners, support teams and other engineering teams across the organisation.
+
+• The environment values hands-on engineering, pragmatic delivery, production ownership, constructive challenge and continuous learning. Responsibilities:
+
+• deliver business value through high-quality, maintainable and secure software;
+
+• work closely with trading, product owners, support teams and engineers to understand problems, challenge assumptions and translate business intent into implementable solutions;
+
+• own designs and changes from specification and planning through implementation, testing, deployment, production verification and support;
+
+• apply strong Core Java engineering practices across concurrency, multithreading, collections, I/O, networking, JVM behaviour and performance;
+
+• investigate complex production issues, including memory leaks, excessive allocation, high heap or native-memory usage, garbage-collection pressure, thread leaks, deadlocks, Out Of Memory Error and latency degradation;
+
+• analyse heap dumps, thread dumps, Java Flight Recorder recordings and GC logs, and use evidence to identify root cause and propose durable fixes;
+
+• build and operate cloud-ready, containerised services, with particular attention to reliability, scalability, observability and resource management in Kubernetes;
+
+• work in an Agile delivery environment and apply Spec-Driven Development, test-driven development and automated quality controls;
+
+• use AI coding assistants and agents to accelerate analysis, planning, implementation, testing, review and documentation, while retaining engineering ownership and human accountability;
+
+• contribute to a collaborative engineering culture through design reviews, code reviews, knowledge sharing and continuous improvement. Spec-Driven and AI-native engineering Spec-Driven Development is a core expectation of this role. Specifications are treated as the contract connecting business intent, architecture, implementation, testing and production acceptance.
+
+• Create clear specifications before implementation, covering the problem statement, scope, functional behaviour, non-functional requirements, interfaces, constraints, edge cases, acceptance criteria and validation approach.
+
+• Decompose specifications into reviewable implementation plans and small, testable increments.
+
+• Write specifications and repository guidance that can be understood and followed by both human engineers and AI coding agents.
+
+• Use coding agents responsibly for repository investigation, option analysis, implementation, test generation, review and documentation.
+
+• Understand agentic workflows, including context engineering, planning, tool use, permission boundaries, feedback loops, checkpoints and escalation to a human engineer.
+
+• Apply Harness and Loop Engineering principles so that agent actions are controlled, observable and continuously improved.
+
+• Validate AI-generated changes objectively against the specification using tests, static analysis, security checks, performance evidence and human review.
+
+• Maintain traceability from requirement to specification, code change, test evidence and deployment outcome. Core Java and production troubleshooting The successful candidate will be comfortable investigating issues below the application-framework layer and explaining findings clearly to engineers and stakeholders.
+
+• Strong Core Java knowledge, including memory management, object lifecycle, class loading, concurrency, executors, synchronization, collections and performance trade-offs.
+
+• Practical JVM troubleshooting using tools such as JDK Mission Control, Java Flight Recorder, jcmd, jstack, jmap, Visual VM and Eclipse Memory Analyzer.
+
+• Ability to interpret heap histograms, dominator trees, retained-size analysis, thread states, allocation profiles and GC behaviour.
+
+• Understanding of heap, metaspace, code cache, direct buffers, memory-mapped files, thread stacks and other native-memory consumers.
+
+• Ability to diagnose container memory problems where pod or process usage differs from Java heap usage, including cgroup limits and OOMKilled workloads.
+
+• Experience designing reproducible investigations, establishing baselines, testing hypotheses and validating fixes under representative load. Cloud and platform engineering
+
+• Build and operate Java services on cloud or cloud-native platforms using containers and Kubernetes.
+
+• Understand Kubernetes requests and limits, health/readiness checks, autoscaling, graceful shutdown, workload resilience and deployment strategies.
+
+• Apply observability practices using structured logs, metrics, traces, dashboards and actionable alerts.
+
+• Work with Spring and Spring Boot, Kafka or equivalent messaging technologies, REST APIs and asynchronous/event-driven architectures.
+
+• Use CI/CD pipelines and automated quality gates, preferably with Git Lab CI/CD, to deliver repeatable and auditable changes.
+
+• Consider security, secrets management, dependency risk, data protection and least-privilege access as part of design and delivery. Mandatory Skills Description:
+
+• 8+ years of professional software engineering experience, predominantly in Java.
+
+• Strong Core Java design, coding and debugging skills, demonstrated through practical problem solving.
+
+• Hands-on experience investigating JVM memory, garbage collection, concurrency or production-performance issues.
+
+• Experience delivering large-scale enterprise applications using Spring, Spring Boot, Kafka or equivalent technologies.
+
+• Experience with automated testing using JUnit, Mockito or comparable frameworks, plus a strong understanding of TDD.
+
+• Experience with Maven or Gradle, Git, relational databases such as Oracle, and CI/CD pipelines such as Git Lab CI/CD.
+
+• Practical cloud and Kubernetes experience, including operating and troubleshooting containerised Java workloads.
+
+• Ability to produce precise technical specifications, implementation plans and acceptance criteria.
+
+• Practical experience using AI coding assistants or agents, with sound judgement regarding validation, security and human oversight.
+
+• Strong written and spoken English, effective collaboration skills and the confidence to work directly with Front Office stakeholders. Nice-to-Have Skills Description:
+
+• Experience with Python, Kotlin, Type Script or React.
+
+• Experience with public or private cloud platforms and infrastructure-as-code.
+
+• Experience with Open Telemetry, Prometheus, Grafana or equivalent observability tooling.
+
+• Experience creating reusable agent instructions, skills, tool integrations or MCP-based capabilities.
+
+• Knowledge of agent evaluation, tracing, policy enforcement, secure tool execution or AI governance.
+
+• Knowledge of equity derivatives, structured products, pricing, risk, trade capture or electronic/auto-hedging platforms. Languages: English: C 1 Advanced",,https://ch.linkedin.com/company/luxoft,Luxoft,http://www.luxoft.com/theme/luxoft/assets/images/dxc/dxc-luxoft-logo-white.svg,IT Services and IT Consulting,,,http://www.luxoft.com,,"Luxoft, a DXC Technology Company (NYSE: DXC), is a digital strategy and software engineering firm providing bespoke technology solutions that drive business change for customers the world over. Acquired by U.S. company DXC Technology in 2019, Luxoft is a global operation in 44 cities and 21 countries with an international, agile workforce of nearly 18,000 people. It combines a unique blend of engineering excellence and deep industry expertise, helping over 425 global clients innovate in the areas of automotive, financial services, travel and hospitality, healthcare, life sciences, media and telecommunications. 
+DXC Technology is a leading Fortune 500 IT services company which helps global companies run their mission critical systems. Together, DXC and Luxoft offer a differentiated customer-value proposition for digital transformation by combining Luxoft’s front-end digital capabilities with DXC’s expertise in IT modernization and integration. Follow our profile for regular updates and insights into technology and business needs.",https://hk.linkedin.com/jobs/view/java-software-developer-at-luxoft-4501302215,2027-03-16,"HK$20,000.00
+ -
+ HK$40,000.00"
+APAC Legal Counsel (Commercial Contract),Full-time,Bachelor's Degree,3 - 5 Years,"Hong Kong, Hong Kong SAR",Semiconductor Manufacturing,2026-12-15,2027-03-16,"About the Company - Electronic Component Distributor Founded in 1984, Smith sources, manages, and distributes the electronic components that go into everything from mobile phones and computers to appliances and automobiles. Smith is the leading independent distributor of electronic components and ranks eighth among all global distributors. We buy and sell components 24 hours per day, with global sales of USD $6 billion in 2026 and in excess of USD $16 billion over the last five years. What will you do? Review, draft, and negotiate a variety of commercial, sales, and procurement related contracts (i. e., terms and conditions of sale and purchase, non-disclosure agreements, framework, and quality agreements, etc.)Collaborate with internal stakeholders to ensure contract terms are aligned with company policies and business objectives Identify and mitigate contractual risks, ensuring compliance with relevant laws and regulations Maintain accurate records of contract versions, approvals, and execution status Provide guidance to business teams on contract interpretation and obligations Support process improvements in contract management and negotiation workflows Assist in developing contract templates, playbooks, and best practices for contract drafting and negotiation What are we looking for? Strong drafting and negotiation skills with good business acumen, commercial sense Meticulous, dedicated and self-motivated Able to thrive in a fast-paced, global and team-oriented environment while working independently Excellent communication and problem-solving skills, with the ability to balance business needs and legal risk Detail‑oriented, organized, and with the ability to manage multiple contracts simultaneously Ability to interact effectively with multiple levels within an organization and across various jurisdictions Excellent written and oral communication skills. Proficient in reading, writing and speaking English and Mandarin Proficiency in MS Office, experience with contract management systems is an advantage Bachelor’s degree in law, Business, or a related field 5-7 years’ experience in contract negotiation, preferably with in house experience Experience with contract management systems is an advantage.",https://www.smithweb.com/careers,https://www.linkedin.com/company/smith-&-associates,Smith,https://media.licdn.com/dms/image/v2/C4D0BAQES_qZPXoQqhQ/company-logo_200_200/company-logo_200_200/0/1631303546437?e=2147483647&v=beta&t=pm7II1qA642BnGioRzRpx5ZYYJkaIGC40grXLZAEvrw,Semiconductor Manufacturing,1984,Privately Held,https://www.smithweb.com,"Houston, TX","Founded in 1984, Smith is the leading independent distributor of electronic components. Smith’s Intelligent Distribution™ model offers a comprehensive suite of flexible and scalable supply chain solutions to source, manage, test, and ship billions of components to partners worldwide in every industry and vertical. The company is backed by more than 25 certifications and accreditations and has developed and implemented sustainable practices that exceed industry and regulatory requirements. Building on its decades of market data, cutting-edge technology, and a systems-based approach to quality excellence, Smith generated more than USD $3.4 billion in global revenue in 2025 and ranks eighth among all global distributors. Visit www.smithweb.com to learn more.",https://hk.linkedin.com/jobs/view/apac-legal-counsel-commercial-contract-at-smith-4489505798,2027-03-16,"HK$650,000.00
+ -
+ HK$1,500,000.00"
