@@ -960,3 +960,66 @@ WebBeds is a travel brand of Web Travel Group (ASX: WEB) – an ASX 200 listed c
 Find out more about us at webbeds.com",https://hk.linkedin.com/jobs/view/market-manager-at-webbeds-4503700247,2027-03-19,"$60,000.00
  -
  $95,000.00"
+资深网络运维工程师（全球网络架构方向）,Full-time,,,"Hong Kong, Hong Kong SAR",Administration & Operations,2026-11-10,2027-03-19,"1. 負責公司全球 VPN 節點、入口伺服器、出口伺服器及中轉網路的日常部署、監控、維護與故障處理。2. 負責 Linux 伺服器的安裝、配置、升級、安全加固及效能最佳化，保障伺服器和網路服務穩定執行。3. 負責 Proxmox VE（PVE）虛擬化平臺的日常維運，能夠獨立完成虛擬機器、LXC 容器、網橋、網路卡及網路資源配置。4. 負責 VPN 代理服務的部署和維護，熟悉 sing-box、Xray、Trojan、Any TLS 等代理協議及服務端配置。5. 負責國內入口、海外出口及中轉鏈路的網路架構維護，包括來源進出一致、策略路由、多出口、鏈路切換及流量排程。6. 負責香港、日本、臺灣、美國等地區伺服器及網路線路的部署和維護，保障不同地區節點的可用性、速度和連線穩定性。7. 負責 BGP、IEPL、網際網路公網線路及多電信業者網路的故障定位，能夠協助資料中心和線路供應商處理封包遺失、延遲、抖動、路由繞行等問題。8. 負責伺服器 TCP/IP 網路效能最佳化，包括但不限於：.
+
+• TCP 引數調優
+
+• BBR、fq 等擁塞控制配置
+
+• MTU、MSS 調整
+
+• TCP Keepalive 最佳化
+
+• 連線數及埠資源最佳化
+
+• 高併發場景下的核心引數調優9. 負責高併發網路服務的執行維護，能夠分析和處理：
+
+• 連線數過高
+
+• 首包延遲
+
+• TLS 握手失敗
+
+• HTTP 請求超時
+
+• DNS 解析異常
+
+• DNS 洩漏
+
+• 埠耗盡
+
+• 檔案描述符不足
+
+• softirq CPU 佔用過高
+
+• nf_conntrack 表滿
+
+• SYN Flood 等網路攻擊10. 負責 iptables、nftables、ip rule、ip route、策略路由及 Linux 網橋配置，能夠根據業務要求實現多 IP、多網路卡、多出口及源地址路由控制。11. 負責 Nginx、HAProxy 等網路服務的部署和維護，能夠處理反向代理、TCP 轉發、TLS 證書、SNI、HTTP/2 等相關問題。12. 負責節點監控、日誌分析和告警體系建設，對伺服器 CPU、記憶體、磁碟、頻寬、連線數、封包遺失率及服務狀態進行持續監控。13. 負責網路安全事件排查，能夠分析異常掃描、SYN Flood、惡意請求、木馬外聯、C 2 通訊及濫用投訴等問題。14. 負責對接資料中心、雲服務商、專線供應商及 IP 資源供應商，跟進網路故障、伺服器故障、IP 封禁和線路質量問題。15. 編寫並維護伺服器部署指令碼、巡檢指令碼、故障處理文件及標準化維運流程。16. 配合用戶端、後端及產品團隊排查 VPN 連線失敗、速度慢、斷連、地域識別錯誤、串流媒體訪問失敗等問題。17. 參與全球 VPN 網路架構最佳化，包括節點容量規劃、線路成本最佳化、故障自動切換、智慧排程及高可用性架構建設。",,,中國聯信有限公司,https://static.licdn.com/aero-v1/sc/h/xlk678jv0tjp79pv10kglzkf,,,,,,,https://hk.linkedin.com/jobs/view/%E8%B5%84%E6%B7%B1%E7%BD%91%E7%BB%9C%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88%EF%BC%88%E5%85%A8%E7%90%83%E7%BD%91%E7%BB%9C%E6%9E%B6%E6%9E%84%E6%96%B9%E5%90%91%EF%BC%89-4503462374,2027-03-19,
+Quantitative Researcher – Equities / Machine Learning,Full-time,Master's Degree,No Experience Required,"Hong Kong, Hong Kong SAR",Human Resources Services,2024-11-05,2027-03-19,"Alpha Access is partnering with a leading quantitative investment firm to identify talented Quantitative Researchers to join its systematic equity research team. The team focuses on data-driven investment strategies, alpha research, statistical modelling and machine learning applications in financial markets. We welcome both experienced quantitative researchers and exceptional recent graduates with strong quantitative and programming capabilities. Key Responsibilities Research and develop systematic equity trading strategies and predictive signals. Identify alpha opportunities through statistical analysis, machine learning and large-scale financial datasets. Develop, backtest and optimise quantitative models and investment strategies. Research innovative methodologies in feature engineering, factor modelling and portfolio construction. Collaborate with portfolio managers, quantitative developers and other researchers to translate research into live trading strategies. Monitor strategy performance and continuously improve existing models. Requirements Bachelor's, Master's or Ph D degree in Mathematics, Statistics, Computer Science, Physics, Engineering, Financial Engineering or a related quantitative discipline. Strong foundation in probability, statistics, mathematical modelling and machine learning. Strong programming skills in Python; proficiency in C++ is a plus. Experience in quantitative research, alpha modelling, systematic trading or machine learning research is preferred. Experience with large-scale datasets and quantitative research methodologies. Strong analytical thinking, intellectual curiosity and problem-solving skills. Exceptional fresh graduates and candidates from non-financial research backgrounds are welcome to apply. Preferred Qualifications Experience at a quantitative hedge fund, proprietary trading firm, systematic asset manager or leading technology company. Experience in equity alpha research, factor research, intraday strategies or machine learning-driven investment strategies. Research experience in deep learning, time-series modelling or alternative data.",li@al-access.com,https://hk.linkedin.com/company/alpha-access-limited,Alpha Access Limited,https://www.al-access.com/wp-content/uploads/2018/11/logo英文.png,Human Resources Services,2017,Partnership,http://al-access.com/,"Hong Kong , Sheung Wan","α is the first letter of the Greek Alphabet, often considered the active return on an investment, gauges the performance of an investment against a market index used as a benchmark. The excess returns of a fund relative to the return of a benchmark index is the fund's alpha.
+
+Talent is the alpha of every business from conglomerate to start up. The right opportunity is also alpha in every professional’s career life. We are partner with all business owners/professionals to access their alpha.
+
+We provide different solution based on client needs, including but not limited:
+ 
+ 
+• Executive search
+• Contingency search
+• Talent market mapping
+• Salary survey
+ 
+ 
+
+Our Specialization
+
+Based in Hong Kong, we are covering Greater China/ Asia region opportunity; we are the bridge of China outbound and inbound opportunities.
+
+To become industry expert, we are focus on what we are good at:
+ 
+ 
+• Private Equity and Alternative Investment
+• Hedge Fund
+• Quant fund
+• Digital Asset
+• Management Consulting and Corporate M&A
+• AI
+Phone: +852 6508 6165",https://hk.linkedin.com/jobs/view/quantitative-researcher-%E2%80%93-equities-machine-learning-at-alpha-access-limited-4497104245,2027-03-19,
